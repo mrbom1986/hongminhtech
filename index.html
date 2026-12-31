@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hồng Minh – Bảng giá thiết bị máy tính</title>
+<meta name="claude:search" content="Trang web tiếng Việt của Công ty TNHH Công nghệ Hồng Minh: bảng giá SSD, RAM, CPU, ổ cứng, thẻ nhớ, màn hình, cùng mục laptop, camera, wifi. Người xem tìm theo tên, lọc theo nhóm và sắp xếp theo giá.">
+<meta name="description" content="Công ty TNHH Công nghệ Hồng Minh: linh kiện, thiết bị máy tính, laptop, camera, wifi.">
+<link rel="canonical" href="https://hongminhtech.net/">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f6f8;--card:#fff;--ink:#14232e;--mut:#5b6c78;--line:#d8e0e6;--acc:#0b5cab;--price:#c2261d}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f171d;--card:#17232c;--ink:#e8eef2;--mut:#98a9b5;--line:#2a3a46;--acc:#6db3f5;--price:#ff8a7a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f171d;--card:#17232c;--ink:#e8eef2;--mut:#98a9b5;--line:#2a3a46;--acc:#6db3f5;--price:#ff8a7a}
+*{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 'Be Vietnam Pro',system-ui,sans-serif}
+main,header>div,footer>div{max-width:1040px;margin:auto;padding:20px 16px}
+header{background:#0a2540;color:#fff}header p{color:#c5d6e8;max-width:52ch}header nav{margin:0 0 28px;justify-content:space-between;align-items:center}
+header a{color:#fff;display:inline;margin-right:14px;text-decoration:none}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}.hero>div{flex:1;min-width:260px}.hero svg{width:min(340px,100%);color:#6db3f5}
+h2{margin:8px 0 12px}#t{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-bottom:24px}
+#t button{display:flex;flex-direction:column;align-items:center;padding:14px;color:var(--acc)}#t span{color:var(--ink);font-weight:600}
+.pic{aspect-ratio:4/3;display:grid;place-items:center;color:var(--acc);position:relative}.pic svg{width:56%}.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;border-radius:6px}
+#t .pic{width:100%}
+footer{border-top:1px solid var(--line)}
+h1{margin:0;font-size:clamp(26px,6vw,40px);font-weight:800}p{color:var(--mut);margin:4px 0 16px}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+input,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:9px 12px}
+input{flex:1;min-width:200px}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+button{cursor:pointer}button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+li{display:flex;flex-direction:column;gap:6px;padding:12px;background:var(--card);border:1px solid var(--line);border-radius:8px}
+li>span{flex:1;font-weight:600}
+small{display:block;color:var(--mut);font-weight:400}
+b{font-size:18px;color:var(--price);white-space:nowrap;font-variant-numeric:tabular-nums;}
+a{color:var(--acc);display:block;font-weight:400}
+</style>
+</head>
+<body>
+<header><div>
+<nav class="tools"><strong>Hồng Minh Tech</strong><span><a href="#sanpham">Sản phẩm</a><a href="#lienhe">Liên hệ</a></span></nav>
+<div class="hero"><div>
+<h1>Công ty TNHH Công nghệ Hồng Minh</h1>
+<p>Laptop, camera, wifi, linh kiện và thiết bị máy tính. Giá và tình trạng hàng có thể thay đổi, vui lòng hỏi lại trước khi mua.</p>
+</div><svg viewBox="0 0 200 140" fill="none" stroke="currentColor" stroke-width="3" role="img" aria-label="Màn hình và laptop"><rect x="20" y="10" width="120" height="80" rx="5"/><path d="M65 115h30M80 90v25"/><rect x="100" y="65" width="80" height="50" rx="4" fill="#0a2540"/><path d="M88 125h104"/></svg></div>
+</div></header>
+<main>
+<h2 id="sanpham">Sản phẩm</h2>
+<div id="t"></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Tìm sản phẩm, ví dụ: 512GB, i5, DDR4" aria-label="Tìm sản phẩm">
+<select id="s" aria-label="Sắp xếp"><option value="0">Theo danh mục</option><option value="1">Giá thấp đến cao</option><option value="-1">Giá cao đến thấp</option></select>
+</div>
+<nav id="n"></nav>
+<p id="c" aria-live="polite"></p>
+<ul id="l"></ul>
+</main>
+<footer id="lienhe"><div><h2>Liên hệ</h2><p><strong>Công ty TNHH Công nghệ Hồng Minh</strong><br>Website: hongminhtech.net</p><p id="ct"></p></div></footer>
+<script>
+const PHONE='0906782454'; // số điện thoại công ty
+const ADDRESS='175/57 Nguyễn Thiện Thuật, Phường Bàn Cờ, Hồ Chí Minh'; // địa chỉ công ty
+const ZALO='0906782454'; // nhập số Zalo của shop để hiện nút "Hỏi mua"
+const MARKUP=20000;
+// tên|giá nguồn (nghìn đồng)|bảo hành (tháng)
+const D={
+'SSD':`SSD 128GB KingFast F10|550|36;SSD 128GB HIKsemi E100|620|36;SSD 256GB KingFast F10|810|36;SSD 256GB Lexar NS100|1005|36;SSD 240GB Kingston SA400|1695|36;SSD 512GB HIKsemi Wave|1700|36;SSD 512GB Lexar NS100|1810|36;SSD 480GB Kingston SA400|2550|36;SSD 1TB Patriot P210|2990|36;SSD 1TB Western Blue SA510|4350|60;SSD 500GB Samsung 870 EVO|6250|60`,
+'SSD NVMe':`NVMe 256GB HIKsemi Wave|1180|36;NVMe 256GB Lexar NM620|1350|36;NVMe 512GB HIKsemi Wave|2080|36;NVMe 500GB Kingston NV3 Gen4|2850|36;NVMe 1TB Kingston NV3 Gen4|3750|36;NVMe 1TB Samsung 990 EVO Plus|6490|60`,
+'RAM':`RAM PC DDR3 8GB/1600 TXRUI|410|36;RAM PC DDR4 8GB/3200 Memrunner|1200|36;RAM PC DDR4 8GB/3200 Kingston Fury Beast|1800|36;RAM PC DDR4 16GB/3200 Kingbank tản nhiệt|2550|60;RAM PC DDR4 16GB/3200 Kingston Fury Beast|3190|36;RAM PC DDR5 16GB/5600 Kingmax|5550|36;RAM laptop DDR4 8GB/3200 Kingmax|1690|36;RAM laptop DDR4 16GB/3200 Lexar|2750|36;RAM laptop DDR5 16GB/5600 Lexar|5800|36`,
+'CPU':`Intel i3-10105F|1690|36;Intel i3-12100F (không fan)|2590|36;Intel i5-12400F (không fan)|3190|36;Intel i5-12400 (không fan)|3890|36;Intel i5-14400F (không fan)|3650|36;Intel i7-12700F (không fan)|7400|36;Intel i7-14700F (không fan)|8790|36`,
+'Ổ cứng HDD':`HDD 1TB Seagate SkyHawk|3030|36;HDD 2TB Western Purple|3200|36;HDD 4TB Seagate SkyHawk|4400|36;HDD di động 1TB WD Elements|2500|24;HDD di động 2TB Seagate One Touch|3200|24`,
+'Thẻ nhớ':`MicroSD 32GB HIKSEMI|185|60;MicroSD 64GB Kingston|275|60;MicroSD 128GB SanDisk|485|60;MicroSD 256GB SanDisk|930|60`,
+'Màn hình':`LCD 19” Glowy GW19 (VGA, HDMI)|820|;LCD 22” Glowy GW22 (VGA, HDMI)|1000|;LCD 24” Glowy G24F100 IPS 100Hz|1390|;LCD 24” NPC MF2475 IPS 75Hz|1500|;LCD 27” Glowy G27F120 VA 120Hz|1860|;LCD 27” NPC MF2708-A IPS 120Hz|1950|;LCD 27” NPC MH270L 2K 165Hz|2900|;LCD 32” NPC MH320C cong 165Hz|3500|`,
+'Laptop':'','Camera':'','Wifi':''};
+let P;
+const build=()=>P=Object.entries(D).flatMap(([g,t])=>t.split(';').filter(Boolean).map(r=>{const[n,v,w]=r.split('|');return{g,n,w,v:v*1000+MARKUP}}));
+let cat='Tất cả';
+// Ảnh thật: chép vào thư mục images/ theo tên bên dưới
+const IMG={'SSD':['ssd','<rect x="12" y="8" width="40" height="48" rx="5"/><path d="M20 18h24M20 46h10"/>'],'SSD NVMe':['nvme','<rect x="4" y="22" width="56" height="20" rx="2"/><path d="M14 27h14v10H14zM36 27h14v10H36z"/>'],'RAM':['ram','<path d="M4 20h56v24H4zM12 26h8v10h-8zM28 26h8v10h-8zM44 26h8v10h-8zM10 44v5M22 44v5M42 44v5M54 44v5"/>'],'CPU':['cpu','<path d="M16 16h32v32H16zM26 26h12v12H26zM24 8v8M40 8v8M24 48v8M40 48v8M8 24h8M8 40h8M48 24h8M48 40h8"/>'],'Ổ cứng HDD':['hdd','<rect x="12" y="6" width="40" height="52" rx="4"/><circle cx="32" cy="28" r="14"/><path d="M32 28l-12 22"/>'],'Thẻ nhớ':['the-nho','<path d="M18 6h22l10 12v40H18zM24 12v10M31 12v10M38 14v8"/>'],'Màn hình':['man-hinh','<path d="M6 10h52v34H6zM32 44v10M20 54h24"/>'],'Laptop':['laptop','<path d="M12 14h40v30H12zM4 50h56"/>'],'Camera':['camera','<circle cx="32" cy="26" r="18"/><circle cx="32" cy="26" r="7"/><path d="M22 56h20l-4-13H26z"/>'],'Wifi':['wifi','<path d="M8 24q24-22 48 0M16 34q16-14 32 0M24 43q8-7 16 0"/><circle cx="32" cy="52" r="3"/>']};
+const pic=g=>`<div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">${IMG[g][1]}</svg><img src="images/${IMG[g][0]}.jpg" alt="${g}" loading="lazy" onerror="this.remove()"></div>`;
+Object.keys(D).forEach(g=>{const b=document.createElement('button');b.innerHTML=pic(g)+`<span>${g}</span>`;b.onclick=()=>{cat=g;draw();$('n').scrollIntoView()};$('t').append(b)});
+$('ct').textContent=[PHONE&&'Điện thoại: '+PHONE,ZALO&&'Zalo: '+ZALO,ADDRESS&&'Địa chỉ: '+ADDRESS].filter(Boolean).join(', ');
+const $=id=>document.getElementById(id);
+['Tất cả',...Object.keys(D)].forEach(g=>{const b=document.createElement('button');b.textContent=g;b.onclick=()=>{cat=g;draw()};$('n').append(b)});
+function draw(){
+const k=$('q').value.toLowerCase().trim().split(/\s+/),s=+$('s').value;
+const r=P.filter(p=>(cat==='Tất cả'||p.g===cat)&&k.every(x=>p.n.toLowerCase().includes(x)));
+if(s)r.sort((a,b)=>s*(a.v-b.v));
+for(const b of $('n').children)b.setAttribute('aria-pressed',b.textContent===cat);
+$('c').textContent=r.length?r.length+' sản phẩm':D[cat]===''?'Giá '+cat+': liên hệ '+PHONE+' (điện thoại, Zalo).':'Không tìm thấy. Thử từ khóa ngắn hơn hoặc chọn “Tất cả”.';
+$('l').hidden=!r.length;
+$('l').innerHTML=r.map(p=>`<li>${pic(p.g)}<span>${p.n}<small>${p.g}${p.w?', bảo hành '+p.w+' tháng':''}</small></span><b>${p.v.toLocaleString('vi-VN')}₫${ZALO?`<a href="https://zalo.me/${ZALO}" target="_blank" rel="noopener">Hỏi mua</a>`:''}</b></li>`).join('');
+}
+build();$('q').oninput=$('s').onchange=draw;draw();
+// gia.json do cap_nhat_gia.py tạo; không có thì dùng giá sẵn trong trang
+fetch('gia.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{Object.assign(D,j.groups);build();draw();$('ct').textContent+='. Giá cập nhật ngày '+j.updated}).catch(()=>{});
+</script>
+</body>
+</html>
