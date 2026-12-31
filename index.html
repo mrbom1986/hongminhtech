@@ -74,13 +74,13 @@ const D={
 'Laptop':'','Camera':'','Wifi':''};
 let P;
 const build=()=>P=Object.entries(D).flatMap(([g,t])=>t.split(';').filter(Boolean).map(r=>{const[n,v,w]=r.split('|');return{g,n,w,v:v*1000+MARKUP}}));
+const $=id=>document.getElementById(id);
 let cat='Tất cả';
 // Ảnh thật: chép vào thư mục images/ theo tên bên dưới
 const IMG={'SSD':['ssd','<rect x="12" y="8" width="40" height="48" rx="5"/><path d="M20 18h24M20 46h10"/>'],'SSD NVMe':['nvme','<rect x="4" y="22" width="56" height="20" rx="2"/><path d="M14 27h14v10H14zM36 27h14v10H36z"/>'],'RAM':['ram','<path d="M4 20h56v24H4zM12 26h8v10h-8zM28 26h8v10h-8zM44 26h8v10h-8zM10 44v5M22 44v5M42 44v5M54 44v5"/>'],'CPU':['cpu','<path d="M16 16h32v32H16zM26 26h12v12H26zM24 8v8M40 8v8M24 48v8M40 48v8M8 24h8M8 40h8M48 24h8M48 40h8"/>'],'Ổ cứng HDD':['hdd','<rect x="12" y="6" width="40" height="52" rx="4"/><circle cx="32" cy="28" r="14"/><path d="M32 28l-12 22"/>'],'Thẻ nhớ':['the-nho','<path d="M18 6h22l10 12v40H18zM24 12v10M31 12v10M38 14v8"/>'],'Màn hình':['man-hinh','<path d="M6 10h52v34H6zM32 44v10M20 54h24"/>'],'Laptop':['laptop','<path d="M12 14h40v30H12zM4 50h56"/>'],'Camera':['camera','<circle cx="32" cy="26" r="18"/><circle cx="32" cy="26" r="7"/><path d="M22 56h20l-4-13H26z"/>'],'Wifi':['wifi','<path d="M8 24q24-22 48 0M16 34q16-14 32 0M24 43q8-7 16 0"/><circle cx="32" cy="52" r="3"/>']};
 const pic=g=>`<div class="pic"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">${IMG[g][1]}</svg><img src="images/${IMG[g][0]}.jpg" alt="${g}" loading="lazy" onerror="this.remove()"></div>`;
 Object.keys(D).forEach(g=>{const b=document.createElement('button');b.innerHTML=pic(g)+`<span>${g}</span>`;b.onclick=()=>{cat=g;draw();$('n').scrollIntoView()};$('t').append(b)});
 $('ct').textContent=[PHONE&&'Điện thoại: '+PHONE,ZALO&&'Zalo: '+ZALO,ADDRESS&&'Địa chỉ: '+ADDRESS].filter(Boolean).join(', ');
-const $=id=>document.getElementById(id);
 ['Tất cả',...Object.keys(D)].forEach(g=>{const b=document.createElement('button');b.textContent=g;b.onclick=()=>{cat=g;draw()};$('n').append(b)});
 function draw(){
 const k=$('q').value.toLowerCase().trim().split(/\s+/),s=+$('s').value;
